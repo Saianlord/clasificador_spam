@@ -1,0 +1,14 @@
+evidencias/
+resultados.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.tmp
+*.temp
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp
